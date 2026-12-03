@@ -1,10 +1,10 @@
 {
-  "date": "2026-11-24",
+  "date": "2026-11-29",
   "sat": "Terra",
-  "dist_km": -21.8,
-  "area_km2": 17086.0,
-  "lon_cut": -56.3521,
-  "quality": "clear_gf",
-  "front_interp": 0.298,
-  "generated_utc": "2026-12-02 12:42"
+  "dist_km": -17.2,
+  "area_km2": 17784.0,
+  "lon_cut": -56.3143,
+  "quality": "clear",
+  "front_interp": 0.016,
+  "generated_utc": "2026-12-03 17:18"
 }
