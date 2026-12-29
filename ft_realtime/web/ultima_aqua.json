@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-27",
   "sat": "Aqua",
-  "dist_km": 5.5,
-  "area_km2": 19082.0,
-  "lon_cut": -56.2812,
-  "quality": "clear_gf",
-  "front_interp": 0.212,
-  "generated_utc": "2026-12-29 00:15"
+  "dist_km": 33.2,
+  "area_km2": 16124.0,
+  "lon_cut": -55.9562,
+  "quality": "clear",
+  "front_interp": 0.0,
+  "generated_utc": "2026-12-29 21:51"
 }
